@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ed Monterde — From Learning to Expressing · COMSKIL E-Portfolio</title>
+<meta name="description" content="Final Integrating Project for COMSKIL, De La Salle University: an e-portfolio by Ed-Lorraine Monterde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;family=Inter:wght@300;400;500&amp;family=JetBrains+Mono:wght@400&amp;display=swap">
+<style>
+body{margin:0;background:#0B0B0A}
+a{color:#ECE8DF;text-decoration:none}a:hover{color:#E6D36A}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(16px,4vw,56px);box-sizing:border-box}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300}
+.tr{position:absolute;left:-999px;top:-999px;width:clamp(120px,13vw,190px);height:auto;opacity:0;pointer-events:none;border-radius:3px;box-shadow:0 24px 60px rgba(0,0,0,.6);will-change:transform,opacity}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:inline-block;animation:up 1.4s cubic-bezier(.16,1,.3,1) both}.ln:nth-child(2)>span{animation-delay:.12s}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+@keyframes mq{to{transform:translateX(-50%)}}.mq{display:flex;width:max-content;animation:mq 48s linear infinite}
+@keyframes pulse{50%{opacity:.25}}.dot{animation:pulse 2.4s ease-in-out infinite}
+.motion .rv:not([data-in]){opacity:0;transform:translateY(32px)}.rv{transition:opacity 1.1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1)}
+.card{transition:background .5s,border-color .5s}.card:hover{background:#151513 !important;border-color:rgba(230,211,106,.45) !important}
+.fan img{transition:transform .8s cubic-bezier(.16,1,.3,1)}.fan:hover img:nth-child(1){transform:rotate(-14deg) translateX(-40px)}.fan:hover img:nth-child(3){transform:rotate(14deg) translateX(40px)}
+.row:hover .rt{color:#E6D36A}.nav a{opacity:.72;transition:opacity .3s}.nav a:hover{opacity:1}
+@media (max-width:1100px){.tl{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.navl{display:none !important}}
+@media (max-width:860px){.g2,.g3,.g4,.tl,.hero{grid-template-columns:minmax(0,1fr) !important}.g2>*,.g3>*{grid-column:auto !important}.hide-s{display:none !important}.row{grid-template-columns:40px minmax(0,1fr) !important}.sec{padding:80px 0 !important}}
+.mcols{columns:3;column-gap:20px}@media (max-width:860px){.mcols{columns:1}}
+img.bw{border-radius:4px}.bw-on img.bw.bw-tx{opacity:0 !important}
+@media (prefers-reduced-motion:reduce){.mq,.ln>span,.dot{animation:none}.rv{transition:none}}
+</style>
+<style>html,body{margin:0;background:#0B0B0A}</style>
+</head>
+<body>
+<div data-ref="pf-root" style="background:#0B0B0A;color:#ECE8DF;font-family:Inter,system-ui,sans-serif;font-weight:300;font-size:16px;line-height:1.6;width:100%;overflow:hidden">
+
+<header class="nav" style="position:sticky;top:0;z-index:50;background:rgba(11,11,10,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(236,232,223,.1)">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px">
+<a href="#home" class="serif" style="font-size:28px;letter-spacing:.02em">E.M</a>
+<nav class="navl mono" style="display:flex;gap:28px;font-size:10.5px">
+<a href="#journey">Journey</a><a href="#lessons">Lessons</a><a href="#works">Works</a><a href="#reflections">Reflections</a><a href="#growth">Growth</a><a href="#beyond">Beyond</a><a href="#closing">Contact</a>
+</nav>
+<div class="mono" style="display:flex;align-items:center;gap:10px;border:1px solid rgba(236,232,223,.16);border-radius:999px;padding:10px 16px;font-size:10px;color:#A39E93"><span class="dot" style="width:6px;height:6px;border-radius:50%;background:#E6D36A"></span>COMSKIL · Term 3</div>
+</div>
+</header>
+
+<section id="home" data-ref="home-hero" style="position:relative;min-height:880px;overflow:hidden;border-bottom:1px solid rgba(236,232,223,.1)">
+<canvas data-ref="hero-gl" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;display:block"></canvas>
+<div aria-hidden="true" style="position:absolute;inset:0;z-index:2;pointer-events:none">
+<img class="tr" src="assets/img/communicate.jpg" alt=""><img class="tr" src="assets/img/four-d.jpg" alt=""><img class="tr" src="assets/img/creativity.jpg" alt=""><img class="tr" src="assets/img/gt-slide.jpg" alt=""><img class="tr" src="assets/img/read-yourself.jpg" alt=""><img class="tr" src="assets/img/week-3.jpg" alt=""><img class="tr" src="assets/img/leading.jpg" alt=""><img class="tr" src="assets/img/week-11.jpg" alt=""><img class="tr" src="assets/img/communicate.jpg" alt=""><img class="tr" src="assets/img/four-d.jpg" alt=""><img class="tr" src="assets/img/creativity.jpg" alt=""><img class="tr" src="assets/img/gt-slide.jpg" alt=""><img class="tr" src="assets/img/read-yourself.jpg" alt=""><img class="tr" src="assets/img/week-3.jpg" alt="">
+</div>
+<div class="wrap hero" style="position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;padding-top:56px;padding-bottom:56px;min-height:880px;pointer-events:none">
+<div style="display:flex;flex-direction:column;justify-content:space-between;gap:48px;position:relative">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:640px" class="g3">
+<div><div class="mono" style="color:#8C877D;margin-bottom:10px">Call me</div><div style="color:#C9C4B9">Ed — sometimes Raine</div></div>
+<div><div class="mono" style="color:#8C877D;margin-bottom:10px">One word</div><div class="serif" style="font-style:italic;font-size:24px;line-height:1.1">Extraordinary</div></div>
+<div><div class="mono" style="color:#8C877D;margin-bottom:10px">Off the clock</div><div style="color:#C9C4B9">Running, journaling, church hopping</div></div>
+</div>
+<div>
+<div class="mono" style="color:#A39E93;display:flex;align-items:center;gap:14px;margin-bottom:18px">01 — Home <span style="flex:0 0 56px;height:1px;background:rgba(236,232,223,.3)"></span> From learning to expressing</div>
+<h1 class="serif" style="margin:0;font-size:clamp(64px,10.5vw,172px);line-height:.86;letter-spacing:-.02em;font-weight:300">
+<span class="ln"><span>Ed-Lorraine</span></span>
+<span class="ln" style="padding-left:clamp(24px,6vw,110px)"><span style="font-style:italic;color:#D9D3C6">Monterde</span></span>
+</h1>
+<p style="max-width:560px;margin:36px 0 0;font-size:18px;color:#C9C4B9">I came into COMSKIL thinking good communication meant saying more. Fourteen weeks later, I&#39;d say it means giving the listener <em class="serif" style="font-size:22px;color:#E6D36A">exactly enough</em> — clear, backed by proof, and in my own voice.</p>
+<div class="mono" style="margin-top:28px;color:#8C877D;font-size:10px">BS Business Management, Business Analytics · De La Salle University · Laguna 500 Scholar</div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:20px">
+<div style="position:relative;aspect-ratio:4/5;border:1px solid rgba(236,232,223,.14);background:linear-gradient(160deg,rgba(236,232,223,.05),rgba(236,232,223,0));display:flex;align-items:center;justify-content:center;text-align:center">
+<img src="assets/img/hero-camera.jpg" alt="Ed-Lorraine Monterde holding a camera up to one eye, wearing a 10K finisher medal" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:grayscale(1) contrast(1.08) brightness(.92)">
+<div class="mono" style="position:absolute;left:-30px;bottom:0;transform:rotate(-90deg);transform-origin:left bottom;color:#8C877D;font-size:9.5px;white-space:nowrap">1261_COMSKIL_C02 // Vol. 01</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(236,232,223,.12);border:1px solid rgba(236,232,223,.12)">
+<div style="background:#0F0F0E;padding:16px"><div class="serif" style="font-size:30px;line-height:1;color:#E6D36A">Best</div><div class="mono" style="font-size:9px;color:#A39E93;margin-top:8px;letter-spacing:.14em">Speaker · class vote</div></div>
+<div style="background:#0F0F0E;padding:16px"><div class="serif" style="font-size:30px;line-height:1">100</div><div class="mono" style="font-size:9px;color:#A39E93;margin-top:8px;letter-spacing:.14em">Cover letter · résumé</div></div>
+<div style="background:#0F0F0E;padding:16px"><div class="serif" style="font-size:30px;line-height:1">45/45</div><div class="mono" style="font-size:9px;color:#A39E93;margin-top:8px;letter-spacing:.14em">3 V&#39;s reflection</div></div>
+</div>
+</div>
+</div>
+<div class="mono hide-s" style="position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);color:#8C877D;font-size:9.5px">Move your cursor · Scroll to read</div>
+</section>
+
+<div style="border-bottom:1px solid rgba(236,232,223,.1);padding:22px 0;overflow:hidden" aria-label="The 8 C&#39;s and 3 V&#39;s">
+<div class="mq serif" style="font-size:34px;font-style:italic;color:#8C877D;gap:48px;white-space:nowrap">
+<span>Clear</span><span style="color:#E6D36A">✦</span><span>Concise</span><span style="color:#E6D36A">✦</span><span>Concrete</span><span style="color:#E6D36A">✦</span><span>Correct</span><span style="color:#E6D36A">✦</span><span>Coherent</span><span style="color:#E6D36A">✦</span><span>Complete</span><span style="color:#E6D36A">✦</span><span>Courteous</span><span style="color:#E6D36A">✦</span><span>Considerate</span><span style="color:#E6D36A">✦</span><span style="color:#ECE8DF">Visual</span><span style="color:#E6D36A">✦</span><span style="color:#ECE8DF">Verbal</span><span style="color:#E6D36A">✦</span><span style="color:#ECE8DF">Vocal</span><span style="color:#E6D36A">✦</span>
+<span>Clear</span><span style="color:#E6D36A">✦</span><span>Concise</span><span style="color:#E6D36A">✦</span><span>Concrete</span><span style="color:#E6D36A">✦</span><span>Correct</span><span style="color:#E6D36A">✦</span><span>Coherent</span><span style="color:#E6D36A">✦</span><span>Complete</span><span style="color:#E6D36A">✦</span><span>Courteous</span><span style="color:#E6D36A">✦</span><span>Considerate</span><span style="color:#E6D36A">✦</span><span style="color:#ECE8DF">Visual</span><span style="color:#E6D36A">✦</span><span style="color:#ECE8DF">Verbal</span><span style="color:#E6D36A">✦</span><span style="color:#ECE8DF">Vocal</span><span style="color:#E6D36A">✦</span>
+</div>
+</div>
+
+<section id="journey" class="sec" style="padding:140px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:48px"><span>02 — My Journey</span><span style="color:#E6D36A">i. I learned</span></div>
+<div class="g2" style="display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:end;margin-bottom:80px">
+<h2 class="serif rv" style="margin:0;font-size:clamp(44px,6vw,92px);line-height:.95;letter-spacing:-.015em">Fourteen weeks of learning to say <em style="color:#E6D36A">less, better.</em></h2>
+<div class="rv" style="color:#C9C4B9">
+<p style="margin:0 0 16px">COMSKIL — Communication Skills for Leaders — is a hybrid course at the Ramon V. del Rosario College of Business. Mondays were face-to-face with Sir Richard Rillo; Thursdays were online with Ma&#39;am Edwina Bensal.</p>
+<p style="margin:0;color:#A39E93">Every module ran the same four beats — discover, discuss, demonstrate, deepen — and every output asked the same question in a new form: <em class="serif" style="font-size:20px;color:#ECE8DF">did the listener get what they needed?</em></p>
+</div>
+</div>
+<div class="tl" style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:rgba(236,232,223,.12);border:1px solid rgba(236,232,223,.12)">
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 01</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Sell yourself</div><div style="font-size:13.5px;color:#A39E93">A 2-minute pitch video. My hook: “every good business starts with one good question.”</div></div>
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 01–02</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Foundations</div><div style="font-size:13.5px;color:#A39E93">8 C&#39;s, Grice&#39;s maxims, email writing. A2: analyzing a real message I sent.</div></div>
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 03–04</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Persuasion &amp; cues</div><div style="font-size:13.5px;color:#A39E93">Nonverbal and paralinguistic cues. A3: rewatching myself through the 3 V&#39;s.</div></div>
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 05–06</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Data that talks</div><div style="font-size:13.5px;color:#A39E93">Non-prose forms and data commentaries. Quiz 1, solo then as a group.</div></div>
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 07–09</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Getting hired</div><div style="font-size:13.5px;color:#A39E93">Résumés, cover letters, interviews, the politeness principle.</div></div>
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 10–13</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Leading ideas</div><div style="font-size:13.5px;color:#A39E93">Sinek, Mullins, Kawasaki, two resource speakers. Quiz 2: Panaderia Delight.</div></div>
+<div class="rv card" style="background:#0B0B0A;padding:24px 20px;border:1px solid transparent"><div class="mono" style="color:#E6D36A;font-size:10px">Wk 14</div><div class="serif" style="font-size:24px;line-height:1.1;margin:14px 0 10px">Expressing</div><div style="font-size:13.5px;color:#A39E93">This e-portfolio — everything above, in my own words.</div></div>
+</div>
+<div class="g4" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:20px">
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/four-d.jpg" alt="Course module structure: Discover, Discuss, Demonstrate, Deepen" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;filter:grayscale(.85) contrast(1.05);opacity:.85"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fig. 1 — The four beats of every module</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/gt-slide.jpg" alt="Slide: Analysis based on Grice&#39;s Theory group exercise" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;filter:grayscale(.85);opacity:.85"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fig. 2 — Grice&#39;s Theory group exercise</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/week-3.jpg" alt="Slide: Week 3 reflection questions on persuasion" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;filter:grayscale(.85);opacity:.85"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fig. 3 — Week 3 exit ticket on persuasion</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/week-11.jpg" alt="Slide: Week 11 prompt, Innovation is meaningful when" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block;filter:grayscale(.85);opacity:.85"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fig. 4 — Week 11: “Innovation is meaningful when…”</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="lessons" class="sec" style="padding:140px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:48px"><span>03 — Lessons</span><span style="color:#E6D36A">i. I learned</span></div>
+<h2 class="serif rv" style="margin:0 0 72px;font-size:clamp(44px,6vw,92px);line-height:.95;letter-spacing:-.015em;max-width:980px">Ten ideas I now <em>reach for</em> without thinking.</h2>
+<div class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(236,232,223,.12);border:1px solid rgba(236,232,223,.12)">
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent;grid-column:span 2"><div class="mono" style="color:#8C877D;display:flex;justify-content:space-between"><span>L.01 · Wk 1–2</span><span>Foundations</span></div><h3 class="serif" style="font-size:40px;font-weight:400;line-height:1;margin:28px 0 16px">The 8 C&#39;s of Effective Communication</h3><p style="margin:0 0 20px;color:#C9C4B9;max-width:620px">Clear, concise, concrete, correct, coherent, complete, courteous and considerate. What strikes me most is coherence: put the familiar first and the new information last, so the reader never trips. The 3W feedback model — what I observed, why it matters, the way to replace it — became my template for every peer evaluation.</p><div class="mono" style="font-size:10px;color:#E6D36A">Where I used it → every script, letter and commentary after Week 2</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.02 · Wk 1–2</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">Grice&#39;s Cooperative Principle</h3><p style="margin:0 0 20px;color:#C9C4B9">Quantity, quality, relation, manner. Be exact, be truthful, be relevant, be clear. We rewrote a manager&#39;s feedback email to Mike so each maxim was kept.</p><div class="mono" style="font-size:10px;color:#E6D36A">The maxim I flout most → Quantity</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.03 · Wk 3–4</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">Ethos, pathos, logos</h3><p style="margin:0 0 20px;color:#C9C4B9">Persuasion is credibility, feeling and proof working together. Week 3 asked when persuasion turns unethical. My answer: when it stops being true.</p><div class="mono" style="font-size:10px;color:#E6D36A">Used in → my cover letter</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.04 · Wk 3–4</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">The 3 V&#39;s</h3><p style="margin:0 0 20px;color:#C9C4B9">Visual (gesture, posture, eye contact), verbal (the script), vocal (tone, pitch, pace). Your body can cancel out your words if they don&#39;t agree.</p><div class="mono" style="font-size:10px;color:#E6D36A">Used in → A3, then the Best Speaker video</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.05 · Wk 5–6</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">Non-prose forms</h3><p style="margin:0 0 20px;color:#C9C4B9">Ten ways to show data without paragraphs, from tables to Gantt charts. In APA, a table needs five parts: number, title, headings, body, note.</p><div class="mono" style="font-size:10px;color:#E6D36A">Used in → Quiz 1, both parts</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent;grid-column:span 2"><div class="mono" style="color:#8C877D;display:flex;justify-content:space-between"><span>L.06 · Wk 5–6</span><span>Critical thinking</span></div><h3 class="serif" style="font-size:40px;font-weight:400;line-height:1;margin:28px 0 16px">Data commentary, in colour</h3><p style="margin:0 0 22px;color:#C9C4B9;max-width:640px">A commentary has a fixed spine, and the colour code made me see it. A table only matters once you say what it means.</p><div style="display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px">
+<span style="border:1px solid #E5484D;color:#FF8A8D;padding:6px 12px;border-radius:999px">Location + summary</span><span style="border:1px solid #3FA66B;color:#7FD3A1;padding:6px 12px;border-radius:999px">Linking clause + highlights</span><span style="border:1px solid #E58FB0;color:#F2B6CC;padding:6px 12px;border-radius:999px">Prediction</span><span style="border:1px solid #A7744A;color:#D9A57A;padding:6px 12px;border-radius:999px">Implication</span><span style="border:1px solid #4C8DDB;color:#93BDF0;padding:6px 12px;border-radius:999px">Expectation</span><span style="border:1px solid rgba(236,232,223,.5);color:#ECE8DF;padding:6px 12px;border-radius:999px">Recommendation</span><span style="border:1px solid #9A6BD6;color:#C5A6F0;padding:6px 12px;border-radius:999px;text-decoration:underline">Business principle</span></div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.07 · Wk 5–11</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">Theories behind the numbers</h3><p style="margin:0 0 20px;color:#C9C4B9">SWOT, the 4 Ps, break-even, Maslow, Ansoff, supply and demand, Porter&#39;s Five Forces, the BCG matrix. Each one is a lens for explaining why a number moved.</p><div class="mono" style="font-size:10px;color:#E6D36A">Used in → Apple commentary (BCG)</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.08 · Wk 7–9</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">Employment communication</h3><p style="margin:0 0 20px;color:#C9C4B9">Résumés, cover letters and interviews, guided by relevance theory and the politeness principle. Every line I write should answer “why you, for this role?”</p><div class="mono" style="font-size:10px;color:#E6D36A">Used in → SEO Hacker application</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent"><div class="mono" style="color:#8C877D">L.09 · Wk 10–11</div><h3 class="serif" style="font-size:32px;font-weight:400;line-height:1.05;margin:28px 0 16px">Innovation &amp; mindset</h3><p style="margin:0 0 20px;color:#C9C4B9">Sinek on understanding people, Mullins&#39; counter-conventional mindsets, Kawasaki&#39;s art of innovation, Van Edwards on credibility. Lead with a clear value proposition.</p><div class="mono" style="font-size:10px;color:#E6D36A">Used in → Panaderia Delight</div></article>
+<article class="rv card" style="background:#0B0B0A;padding:36px 32px;border:1px solid transparent;grid-column:span 3"><div class="g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center"><div><div class="mono" style="color:#8C877D">L.10 · Wk 12–13</div><h3 class="serif" style="font-size:40px;font-weight:400;line-height:1;margin:28px 0 16px">Professionalism, ethics &amp; teamwork</h3><p style="margin:0;color:#C9C4B9">Two resource speakers — on climbing the career ladder, and on workplace essentials, ethics and hiring — plus the RVRCOB Code of Ethics. My takeaway: credibility is built in small, on-time, courteous moments long before the big presentation.</p></div>
+<div class="fan" style="position:relative;height:300px" aria-label="Pages I highlighted"><img src="assets/img/communicate.jpg" alt="Book page: Learn to communicate like your career depends on it" style="position:absolute;left:50%;top:10px;width:190px;height:260px;object-fit:cover;margin-left:-230px;transform:rotate(-8deg);border-radius:4px;box-shadow:0 20px 50px rgba(0,0,0,.6)"><img src="assets/img/leading.jpg" alt="Quote card: If you are not communicating you are not leading, Jon Gordon" style="position:absolute;left:50%;top:0;width:200px;height:270px;object-fit:cover;margin-left:-100px;z-index:2;border-radius:4px;box-shadow:0 20px 50px rgba(0,0,0,.6)"><img src="assets/img/creativity.jpg" alt="Book page: Unlock your inborn creativity" style="position:absolute;left:50%;top:10px;width:190px;height:260px;object-fit:cover;margin-left:40px;transform:rotate(8deg);border-radius:4px;box-shadow:0 20px 50px rgba(0,0,0,.6)"><div class="mono" style="position:absolute;bottom:-8px;left:0;right:0;text-align:center;font-size:9.5px;color:#8C877D">Pages I highlighted this term</div></div></div></article>
+</div>
+</div>
+</section>
+
+<section id="works" class="sec" style="padding:140px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:48px"><span>04 — My Works</span><span style="color:#E6D36A">ii. I applied</span></div>
+<div class="g2" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;margin-bottom:72px">
+<h2 class="serif rv" style="margin:0;font-size:clamp(44px,6vw,92px);line-height:.95;letter-spacing:-.015em">Selected <em>work.</em></h2>
+<a href="#index" class="mono rv" style="border-bottom:1px solid rgba(236,232,223,.4);padding-bottom:8px;font-size:10.5px">All ten outputs ↓</a>
+</div>
+<div class="g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px">
+<article class="rv" style="grid-column:1 / -1">
+<div style="position:relative;background:#121211;border:1px solid rgba(236,232,223,.1);padding:clamp(28px,5vw,72px);min-height:420px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;overflow:hidden;box-sizing:border-box">
+<div class="mono" style="display:flex;justify-content:space-between;gap:16px;color:#8C877D;flex-wrap:wrap"><span>Quiz 1 · Part 2 · Group · Oct 22</span><span style="color:#E6D36A">100 / 100 · Best Speaker</span></div>
+<blockquote class="serif" style="margin:0;font-size:clamp(30px,4vw,60px);line-height:1.05;font-style:italic;max-width:1000px">“You received the highest number of votes for Best Speaker! Your excellent speaking skills and confidence truly stood out.”</blockquote>
+<div class="mono" style="color:#A39E93;font-size:10px">— Ma&#39;am Edwina Bensal, Dec 5</div>
+</div>
+<div class="g2" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:28px">
+<h3 class="serif" style="margin:0;font-size:36px;font-weight:400;line-height:1.05">The skincare data story — non-prose forms &amp; data commentary, on camera</h3>
+<p style="margin:0;color:#C9C4B9">As a team of business analysts, we researched Brilliant Skin Essentials, a Filipino skincare brand, put its sales growth and customer ratings into tables, and wrote a data commentary for each one. I presented the ratings table: 4.9 out of 5 across 176.1K Shopee ratings, with the Kojic Acid soap selling 2K+ a month. Then we presented it all to section C02 in a 6-minute video. I kept all three promises I made in A3, and the class voted me Best Speaker.</p>
+</div>
+</article>
+<article class="rv">
+<div style="background:#ECE8DF;color:#1A1917;padding:40px 36px;min-height:420px;display:flex;flex-direction:column;gap:18px;font-family:Georgia,serif;font-size:14.5px;line-height:1.65;box-sizing:border-box">
+<div class="mono" style="color:#6B675F;font-size:9.5px">Nov 13, 2026 · Excerpt</div>
+<div>Dear Ms. Zapanta:</div>
+<div>I am excited to apply for the Business Development Associate position at SEO Hacker…</div>
+<div style="background:linear-gradient(transparent 55%,rgba(230,211,106,.75) 55%)">Since August 2023, I have run my own small business, launching a home-based bakery that reached 100 sales in its first month.</div>
+<div style="color:#6B675F">…I would welcome the opportunity to discuss how I can contribute to SEO Hacker in an interview.</div>
+</div>
+<div class="mono" style="display:flex;justify-content:space-between;color:#8C877D;margin-top:22px;font-size:10px"><span>Mock cover letter &amp; résumé · Individual</span><span style="color:#E6D36A">100 / 100</span></div>
+<h3 class="serif" style="margin:12px 0 10px;font-size:32px;font-weight:400;line-height:1.05">One role, one letter</h3>
+<p style="margin:0;color:#C9C4B9">I wrote a cover letter and résumé for a real Business Development Associate opening, using ethos (my bakery and catering experience), logos (100 sales in one month; over $7,000 reconciled every month) and pathos (why digital marketing matters to my family&#39;s business).</p>
+</article>
+<article class="rv">
+<div style="background:#121211;border:1px solid rgba(236,232,223,.1);padding:40px 36px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;box-sizing:border-box">
+<div class="mono" style="color:#8C877D;font-size:9.5px">Panaderia Delight · Growth strategy</div>
+<div class="serif" style="font-size:clamp(34px,3.4vw,50px);line-height:1;font-style:italic">Pandesal.<br>Ensaymada.<br>Ube cheese bread.</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px" class="mono"><span style="background:#E6D36A;color:#0B0B0A;padding:7px 12px;font-size:9.5px">Visual</span><span style="border:1px solid rgba(236,232,223,.3);padding:7px 12px;font-size:9.5px">Strategic</span><span style="border:1px solid rgba(236,232,223,.3);padding:7px 12px;font-size:9.5px">Persuasive</span><span style="border:1px solid rgba(236,232,223,.3);padding:7px 12px;font-size:9.5px">Financially real</span></div>
+</div>
+<div class="mono" style="display:flex;justify-content:space-between;color:#8C877D;margin-top:22px;font-size:10px"><span>Quiz 2 · Group · Nov 27</span><span style="color:#E6D36A">100 / 100</span></div>
+<h3 class="serif" style="margin:12px 0 10px;font-size:32px;font-weight:400;line-height:1.05">Selling bread to strangers</h3>
+<p style="margin:0;color:#C9C4B9">Most of our online bakery&#39;s customers were friends and family; people outside our circle didn&#39;t know the brand. We built a growth plan for customers who don&#39;t know us: brand visuals, target audience to channel to result, and a realistic financial projection. My part, with Jose, was the financial section: ₱300,000 in capital, recipe costing and pricing, and a plan that breaks even by April 2027. Ma&#39;am Wina&#39;s note: “I can feel the effort. I can see that details were addressed.”</p>
+</article>
+</div>
+
+<div id="index" style="margin-top:120px">
+<div class="mono rv" style="color:#A39E93;margin-bottom:20px">Index — every output, individual and group</div>
+<div style="border-top:1px solid rgba(236,232,223,.14)">
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">01</span><span class="serif rt" style="font-size:24px;transition:color .3s">Sell Yourself: The BusCom Leader&#39;s Pitch</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Sep 18</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">100 / 100</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">02</span><span class="serif rt" style="font-size:24px;transition:color .3s">A2 — Communication Analysis</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Sep 25</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">25 / 25</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">03</span><span class="serif rt" style="font-size:24px;transition:color .3s">A3 — Refine Your Nonverbal &amp; Verbal Cues</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Oct 2</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">45 / 45</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">04</span><span class="serif rt" style="font-size:24px;transition:color .3s">Quiz 1.1 — Apple net sales, NPF &amp; DC</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Oct 8</span><span class="mono hide-s" style="text-align:right;font-size:10px">45 / 60</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">05</span><span class="serif rt" style="font-size:24px;transition:color .3s">Quiz 1.2 — Skincare NPF &amp; DC video</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Group 3</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Oct 22</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">100 / 100</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">06</span><span class="serif rt" style="font-size:24px;transition:color .3s">First Peer Evaluation — Group 4</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Oct 26</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">30 / 30</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">07</span><span class="serif rt" style="font-size:24px;transition:color .3s">Mock Cover Letter &amp; Résumé</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Nov 13</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">100 / 100</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">08</span><span class="serif rt" style="font-size:24px;transition:color .3s">Quiz 2 — Panaderia Delight growth strategy</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Group</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Nov 27</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#E6D36A">100 / 100</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">09</span><span class="serif rt" style="font-size:24px;transition:color .3s">Second Peer Evaluation — personal &amp; group reflection</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Nov 27</span><span class="mono hide-s" style="text-align:right;font-size:10px">40 / 50</span></div>
+<div class="row rv" style="display:grid;grid-template-columns:60px minmax(0,1fr) 140px 120px 110px;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(236,232,223,.1)"><span class="mono" style="color:#8C877D">10</span><span class="serif rt" style="font-size:24px;transition:color .3s">Final Integrating Project — this e-portfolio</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Individual</span><span class="mono hide-s" style="color:#8C877D;font-size:10px">Dec 7</span><span class="mono hide-s" style="text-align:right;font-size:10px;color:#8C877D">You are here</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="reflections" class="sec" style="padding:140px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:48px"><span>05 — Reflections</span><span style="color:#E6D36A">iii. I struggled</span></div>
+<h2 class="serif rv" style="margin:0 0 72px;font-size:clamp(44px,6vw,92px);line-height:.95;letter-spacing:-.015em;max-width:1040px">What the feedback said, and what I <em>did with it.</em></h2>
+<div style="display:flex;flex-direction:column;border-top:1px solid rgba(236,232,223,.14)">
+<article class="rv g3" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:40px;padding:48px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div><div class="mono" style="color:#E6D36A;font-size:10px">R.01 · Sell Yourself + A3</div><h3 class="serif" style="font-size:34px;font-weight:400;line-height:1.05;margin:16px 0 14px">Watching myself back</h3><div class="mono" style="color:#8C877D;font-size:9.5px;line-height:2">Visual · Verbal · Vocal<br>Concrete · Clear · Courteous</div></div>
+<p style="margin:0;color:#C9C4B9">What I noticed is that from 0:35 to 0:55 I held a prop near my face, so my open gestures disappeared right when I talked about leadership. My biggest claims, like “turning data into decisions people can actually use,” had no example behind them. And I rushed “head of Christ&#39;s Youth in Action” — about 14 words in 3.5 seconds.</p>
+<p style="margin:0;color:#ECE8DF">So I made three promises: keep both hands visible and use one open-palm gesture per key point; attach one project, result or number to every claim; mark slash pauses and slow down on names, places and titles. <span style="color:#E6D36A">I kept all three for the group video.</span></p>
+</article>
+<article class="rv g3" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:40px;padding:48px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div><div class="mono" style="color:#E6D36A;font-size:10px">R.02 · Quiz 1.1 · 45/60</div><h3 class="serif" style="font-size:34px;font-weight:400;line-height:1.05;margin:16px 0 14px">Long is not the same as complete</h3><div class="mono" style="color:#8C877D;font-size:9.5px;line-height:2">Concise · Complete<br>Grice: Quantity</div></div>
+<blockquote class="serif" style="margin:0;font-size:24px;line-height:1.3;font-style:italic;color:#ECE8DF">“Your work is quite lengthy… I would like to hear your own voice and see your own thinking reflected in your work.”<span class="mono" style="display:block;font-style:normal;font-size:9.5px;color:#8C877D;margin-top:14px">— Ma&#39;am Wina, Oct 12</span></blockquote>
+<p style="margin:0;color:#C9C4B9">My Apple commentary had every colour in it, but it read like a report, not like me. I had broken Grice&#39;s Quantity maxim: I gave more information than the reader needed. <span style="color:#ECE8DF">I learned to choose the two or three numbers that carry the argument, and to cut the rest.</span></p>
+</article>
+<article class="rv g3" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:40px;padding:48px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div><div class="mono" style="color:#E6D36A;font-size:10px">R.03 · Cover letter · 100/100</div><h3 class="serif" style="font-size:34px;font-weight:400;line-height:1.05;margin:16px 0 14px">Connecting every line to the role</h3><div class="mono" style="color:#8C877D;font-size:9.5px;line-height:2">Coherent · Considerate<br>Grice: Relation</div></div>
+<blockquote class="serif" style="margin:0;font-size:24px;line-height:1.3;font-style:italic;color:#ECE8DF">“Your second and third body paragraphs did not have alignment — do not forget to mention that those experiences made you a strong candidate.”<span class="mono" style="display:block;font-style:normal;font-size:9.5px;color:#8C877D;margin-top:14px">— Ma&#39;am Wina, Nov 21</span></blockquote>
+<p style="margin:0;color:#C9C4B9">Even with full marks, the note was right. I listed what I had done but didn&#39;t always say why it mattered to SEO Hacker. <span style="color:#ECE8DF">An experience only persuades once you tie it to the reader&#39;s need.</span> I also took the smaller notes: a bigger font, and no professional profile.</p>
+</article>
+<article class="rv g3" style="display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:40px;padding:48px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div><div class="mono" style="color:#E6D36A;font-size:10px">R.04 · Peer evaluations</div><h3 class="serif" style="font-size:34px;font-weight:400;line-height:1.05;margin:16px 0 14px">Feedback goes both ways</h3><div class="mono" style="color:#8C877D;font-size:9.5px;line-height:2">Courteous · Considerate<br>Grice: Quantity · Manner</div></div>
+<p style="margin:0;color:#C9C4B9">I submitted my first peer evaluation late, so I wrote to my professors before they had to ask: I apologized, attached the file, accepted any deduction, and promised to be on time. Being courteous includes owning a mistake.</p>
+<p style="margin:0;color:#C9C4B9">On the second evaluation, I overcorrected. <em class="serif" style="font-size:20px;color:#ECE8DF">“Some of your responses are too short and abrupt… lacking proper context.”</em> After being told I was too long, I had become too brief. <span style="color:#ECE8DF">Considerate writing gives the reader just enough context to understand.</span></p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="growth" class="sec" style="padding:140px 0;border-bottom:1px solid rgba(236,232,223,.1);background:#0E0E0D">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:48px"><span>06 — My Growth</span><span style="color:#E6D36A">iv. I improved</span></div>
+<h2 class="serif rv" style="margin:0 0 28px;font-size:clamp(44px,6vw,92px);line-height:.95;letter-spacing:-.015em;max-width:1100px">I swung from <em>too much</em> to <em>too little.</em> Now I&#39;m learning where enough is.</h2>
+<p class="rv" style="max-width:640px;color:#C9C4B9;margin:0 0 72px">Grice&#39;s maxim of Quantity says to be as informative as required, and no more. My term was a pendulum around that line.</p>
+<div class="rv" style="position:relative;padding:60px 0 20px">
+<div style="height:1px;background:rgba(236,232,223,.25)"></div>
+<div class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:-7px">
+<div><div style="width:13px;height:13px;border-radius:50%;border:1px solid #ECE8DF;background:#0E0E0D"></div><div class="mono" style="color:#8C877D;margin-top:18px;font-size:10px">Oct 12 · Too much</div><div class="serif" style="font-size:26px;font-style:italic;margin-top:8px;line-height:1.15">“Your work is quite lengthy.”</div></div>
+<div style="text-align:center"><div style="width:13px;height:13px;border-radius:50%;background:#E6D36A;margin:0 auto;box-shadow:0 0 0 8px rgba(230,211,106,.15)"></div><div class="mono" style="color:#E6D36A;margin-top:18px;font-size:10px">Dec 3 – 5 · Enough</div><div class="serif" style="font-size:26px;font-style:italic;margin-top:8px;line-height:1.15">“I can see that details were addressed.” Then: Best Speaker.</div></div>
+<div style="text-align:right"><div style="width:13px;height:13px;border-radius:50%;border:1px solid #ECE8DF;background:#0E0E0D;margin-left:auto"></div><div class="mono" style="color:#8C877D;margin-top:18px;font-size:10px">Dec 2 · Too little</div><div class="serif" style="font-size:26px;font-style:italic;margin-top:8px;line-height:1.15">“Too short and abrupt.”</div></div>
+</div>
+</div>
+<div style="margin-top:96px;border-top:1px solid rgba(236,232,223,.14)">
+<div class="g3 mono" style="display:grid;grid-template-columns:160px minmax(0,1fr) minmax(0,1fr);gap:32px;padding:18px 0;color:#8C877D;font-size:10px;border-bottom:1px solid rgba(236,232,223,.1)"><span class="hide-s">Area</span><span>Before</span><span style="color:#E6D36A">After</span></div>
+<div class="g3 rv" style="display:grid;grid-template-columns:160px minmax(0,1fr) minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="serif" style="font-size:28px;font-style:italic">Verbal</div><p style="margin:0;color:#A39E93">“Turning data into decisions people can actually use” — a claim with nothing behind it.</p><p style="margin:0;color:#ECE8DF">“A home-based bakery that reached 100 sales in its first month.” Each claim now comes with one number.</p></div>
+<div class="g3 rv" style="display:grid;grid-template-columns:160px minmax(0,1fr) minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="serif" style="font-size:28px;font-style:italic">Vocal</div><p style="margin:0;color:#A39E93">14 words in 3.5 seconds on a title my audience didn&#39;t know.</p><p style="margin:0;color:#ECE8DF">Slash-marked scripts, slower names and titles, and a timed rehearsal. The class voted it the most compelling delivery.</p></div>
+<div class="g3 rv" style="display:grid;grid-template-columns:160px minmax(0,1fr) minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="serif" style="font-size:28px;font-style:italic">Visual</div><p style="margin:0;color:#A39E93">One hand on a prop near my face, open gestures gone mid-pitch.</p><p style="margin:0;color:#ECE8DF">Both hands visible, one open-palm gesture per key message, framing checked on camera first.</p></div>
+<div class="g3 rv" style="display:grid;grid-template-columns:160px minmax(0,1fr) minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="serif" style="font-size:28px;font-style:italic">Written</div><p style="margin:0;color:#A39E93">A long Apple commentary that covered everything and said little in my own voice.</p><p style="margin:0;color:#ECE8DF">Short, specific peer feedback in my own words: “What I noticed is…”, “I&#39;d say…”. Next step: add just enough context.</p></div>
+</div>
+</div>
+</section>
+
+<section id="beyond" class="sec" style="padding:140px 0;border-bottom:1px solid rgba(236,232,223,.1)">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:48px"><span>07 — Beyond the Classroom</span><span style="color:#E6D36A">v. I will carry this forward</span></div>
+<div class="g2" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:start">
+<div>
+<h2 class="serif rv" style="margin:0 0 56px;font-size:clamp(44px,6vw,92px);line-height:.95;letter-spacing:-.015em">Where COMSKIL <em>shows up</em> on a Tuesday.</h2>
+<div style="display:flex;flex-direction:column;border-top:1px solid rgba(236,232,223,.14)">
+<div class="rv" style="padding:28px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="mono" style="color:#8C877D;font-size:10px;margin-bottom:10px">Family business · Social media</div><div class="serif" style="font-size:28px;line-height:1.1;margin-bottom:8px">Captions that sell to strangers</div><p style="margin:0;color:#C9C4B9">At our family&#39;s catering business, I run campaigns on Meta, TikTok, Grab, Foodpanda and Maxim. Panaderia Delight taught me to lead with one clear value proposition (Kawasaki) instead of a list of everything we offer.</p></div>
+<div class="rv" style="padding:28px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="mono" style="color:#8C877D;font-size:10px;margin-bottom:10px">Bookkeeping · Reporting</div><div class="serif" style="font-size:28px;line-height:1.1;margin-bottom:8px">A table, then one sentence</div><p style="margin:0;color:#C9C4B9">When I prepare financial data for a proprietor, I use non-prose forms: a correctly titled table, then a commentary that says what changed and what to do about it.</p></div>
+<div class="rv" style="padding:28px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="mono" style="color:#8C877D;font-size:10px;margin-bottom:10px">Christ&#39;s Youth in Action · Service Council</div><div class="serif" style="font-size:28px;line-height:1.1;margin-bottom:8px">Announcements people actually read</div><p style="margin:0;color:#C9C4B9">As Membership &amp; Way of Life Head, I handle documentation and communication. Before anything goes out, I check it against the 5 Ws and an H, and Grice&#39;s Manner: clear, brief and orderly.</p></div>
+<div class="rv" style="padding:28px 0;border-bottom:1px solid rgba(236,232,223,.1)"><div class="mono" style="color:#8C877D;font-size:10px;margin-bottom:10px">Career · Business Development</div><div class="serif" style="font-size:28px;line-height:1.1;margin-bottom:8px">Read the data, read the room</div><p style="margin:0;color:#C9C4B9">I&#39;m aiming for business development in digital marketing. That work joins my specialization in business analytics with everything this course trained: listen first, back every claim, and follow up on time.</p></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:28px;position:sticky;top:110px">
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/read-yourself.jpg" alt="Highlighted book page: There is no self-development without self-awareness" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block;filter:grayscale(.2) contrast(1.05)"><figcaption style="margin-top:14px;color:#A39E93;font-size:14px"><span class="mono" style="font-size:9.5px;color:#8C877D;display:block;margin-bottom:6px">Why I journal</span>“You can read as many books as you like, but if you&#39;re unable to read yourself, you&#39;ll never learn a thing.”</figcaption></figure>
+</div>
+</div>
+<div style="margin-top:96px">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:24px"><span>Outside the syllabus · 2026</span><span>Faith · service · family · discipline</span></div>
+<div class="g3" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px">
+<figure class="rv" style="margin:0;grid-column:span 2"><img class="bw" src="assets/img/photo-24.jpg" alt="CYA DLSU card: How will you radiate Christ this school year? By offering my 5 loaves and 2 fish" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Christ&#39;s Youth in Action · Way of Life &amp; Membership Head</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/photo-29.jpg" alt="Sacrament of Confirmation with a priest and two sponsors" style="width:100%;height:calc(100% - 26px);min-height:240px;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Confirmation · Nov 20 · Chapel of the Most Blessed Sacrament</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/photo-36.jpg" alt="CYA members at their organization booth" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">CYA booth</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/photo-37.jpg" alt="Group visit with religious sisters" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Visit with the sisters</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/photo-27.jpg" alt="Holding a snake at a Halloween event" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Halloween event · yes, that&#39;s a python</figcaption></figure>
+<figure class="rv" style="margin:0;grid-column:span 2"><img class="bw" src="assets/img/photo-33.jpg" alt="Group photo with fellow participants outdoors" style="width:100%;aspect-ratio:16/8;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">[EVENT NAME] · with fellow delegates</figcaption></figure>
+<figure class="rv" style="margin:0"><img class="bw" src="assets/img/photo-31.jpg" alt="With my parents after Confirmation" style="width:100%;height:calc(100% - 26px);min-height:240px;object-fit:cover;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">With my parents</figcaption></figure>
+</div>
+</div>
+<div style="margin-top:72px">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:24px"><span>More moments</span><span>Running · friends · fellowship · home</span></div>
+<div class="mcols">
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-43.jpg" alt="Night-time selfie on a running path" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Night run</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-49.jpg" alt="Biyaheng CYA Booth graphic with Ed holding a CYA sign" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Biyaheng CYA Booth · Day 1 · Aug 30 · Mapúa MCL Gym</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-44.jpg" alt="Friends at a lit-up Christmas house by Henry Sy Sr. Hall" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Christmas lights · Henry Sy Sr. Hall</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-45.jpg" alt="Friends seated inside the Christmas house" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Inside the Christmas house</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-48.jpg" alt="Family photo at a birthday celebration" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Family birthday</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-47.jpg" alt="Selfie sharing a Jollibee meal with a sister and a friend" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Sharing a meal with the sisters</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-46.jpg" alt="Lunch outdoors with the sisters" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Lunch with the sisters</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-55.jpg" alt="Still from Ed's video: the truth is, you must keep going" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">“The truth is… you must keep going” · Sep 18 video</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-56.jpg" alt="Still from Ed's video: I repeat, keep going. Why?" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">“I repeat, keep going. Why?” · Sep 18 video</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-51.jpg" alt="Group photo at a CYA session" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">CYA session</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-53.jpg" alt="CYA women's group photo" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fellowship night</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-54.jpg" alt="Group posing mid-game at a fellowship" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fellowship, mid-game</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-52.jpg" alt="Group photo in front of white curtains" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fellowship group</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-40.jpg" alt="Large group photo, fists up" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">Fists up with the community</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-41.jpg" alt="Group photo with fellow delegates indoors" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">[EVENT NAME] · with fellow delegates</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-42.jpg" alt="Group photo by a green staircase" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">[EVENT NAME] · outside the venue</figcaption></figure>
+<figure class="rv" style="margin:0 0 20px;break-inside:avoid"><img class="bw" src="assets/img/photo-50.jpg" alt="Friends posing in a classroom" style="width:100%;height:auto;display:block"><figcaption class="mono" style="font-size:9.5px;color:#8C877D;margin-top:10px">With friends</figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<section id="closing" class="sec" style="padding:160px 0 64px">
+<div class="wrap">
+<div class="mono rv" style="display:flex;justify-content:space-between;gap:16px;color:#A39E93;margin-bottom:64px"><span>08 — Closing</span><span>A note before you go</span></div>
+<div class="rv" style="text-align:center;max-width:1100px;margin:0 auto">
+<div style="color:#E6D36A;font-size:22px;margin-bottom:28px" aria-hidden="true">✦</div>
+<h2 class="serif" style="margin:0;font-size:clamp(52px,8.5vw,140px);line-height:.92;letter-spacing:-.02em">Read the data.<br><em>Read the room.</em></h2>
+<p style="max-width:620px;margin:40px auto 0;color:#C9C4B9;font-size:17px">That was the closing line of my first pitch in Week 1. I didn&#39;t fully understand it then. Sir Rich and Ma&#39;am Wina — thank you for teaching me that reading the room starts with listening, and that my own voice was worth hearing. I&#39;m still persevering to give my best.</p>
+<div style="display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:48px">
+<a href="https://linkedin.com/in/ed-lorraine-monterde-b89637336" class="mono" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#E6D36A;color:#0B0B0A;font-size:10.5px">Connect on LinkedIn ↗</a>
+<a href="mailto:ed-lorraine_monterde@dlsu.edu.ph" class="mono" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;border:1px solid rgba(236,232,223,.3);font-size:10.5px;text-transform:none;letter-spacing:.06em">ed-lorraine_monterde@dlsu.edu.ph</a>
+</div>
+<div style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px 32px;margin-top:36px;color:#A39E93;font-size:14px"><span>Biñan, Laguna · Philippines</span><span>Open to business development internships</span></div>
+</div>
+<div class="mono" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:140px;padding-top:24px;border-top:1px solid rgba(236,232,223,.1);color:#8C877D;font-size:9.5px"><span>© 2026 Ed-Lorraine O. Monterde</span><span>COMSKIL Final Integrating Project · De La Salle University</span><a href="#home">Back to top ↑</a></div>
+</div>
+</section>
+</div>
+<script>
+class Component {
+  constructor(props) {
+    this.props = props;
+    this.setRoot = (el) => { this.root = el; };
+    this.setHero = (el) => { this.hero = el; };
+    this.setCanvas = (el) => { this.cv = el; };
+    this.mx = 0.7; this.my = 0.55; this.tmx = 0.7; this.tmy = 0.55;
+  }
+  componentDidMount() {
+    this.rm = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    this.initTrail();
+    this.initGL();
+    this.initReveal();
+    this.initBow();
+  }
+  componentWillUnmount() {
+    if (this.hero && this.onMove) this.hero.removeEventListener('pointermove', this.onMove);
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (this.ro) this.ro.disconnect();
+    if (this.io) this.io.disconnect();
+    if (this.vis) this.vis.disconnect();
+    if (this.bowStop) this.bowStop();
+  }
+  initTrail() {
+    const h = this.hero; if (!h) return;
+    const imgs = Array.prototype.slice.call(h.querySelectorAll('.tr'));
+    let i = 0, lx = -999, ly = -999, z = 1;
+    this.onMove = (e) => {
+      const r = h.getBoundingClientRect();
+      const x = e.clientX - r.left, y = e.clientY - r.top;
+      this.tmx = x / r.width; this.tmy = 1 - y / r.height;
+      if (this.props.trail === false || this.rm || !imgs.length) return;
+      if (Math.hypot(x - lx, y - ly) < 84) return;
+      lx = x; ly = y;
+      const im = imgs[i++ % imgs.length];
+      const rot = Math.random() * 16 - 8;
+      im.style.left = x + 'px'; im.style.top = y + 'px'; im.style.zIndex = String(++z);
+      if (im._a) im._a.cancel();
+      if (im.animate) {
+        im._a = im.animate([
+          { opacity: 0, transform: 'translate(-50%,-50%) scale(.5) rotate(' + rot + 'deg)' },
+          { opacity: 1, transform: 'translate(-50%,-50%) scale(1) rotate(' + rot + 'deg)', offset: 0.16 },
+          { opacity: 0, transform: 'translate(-50%,-38%) scale(.82) rotate(' + (rot * 0.3) + 'deg)' }
+        ], { duration: 1400, easing: 'cubic-bezier(.16,1,.3,1)', fill: 'forwards' });
+      }
+    };
+    h.addEventListener('pointermove', this.onMove);
+  }
+  hexToRgb(hex) {
+    const m = /^#?([0-9a-f]{6})$/i.exec(hex || '');
+    const n = m ? parseInt(m[1], 16) : 0xE6D36A;
+    return [((n >> 16) & 255) / 255, ((n >> 8) & 255) / 255, (n & 255) / 255];
+  }
+  initGL() {
+    const c = this.cv; if (!c || this.props.shader === false) return;
+    const gl = c.getContext('webgl', { antialias: false, alpha: false });
+    if (!gl) return;
+    const vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+    const fs = 'precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;uniform vec3 a;' +
+      'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}' +
+      'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+1.),f.x),f.y);}' +
+      'float fb(vec2 p){float v=0.,s=.5;for(int k=0;k<5;k++){v+=s*n(p);p=p*2.03+vec2(1.7,9.2);s*=.5;}return v;}' +
+      'void main(){vec2 uv=gl_FragCoord.xy/r;float ar=r.x/r.y;vec2 q=uv*vec2(ar,1.)*1.8;' +
+      'vec2 d=(uv-m)*vec2(ar,1.);float g=exp(-dot(d,d)*5.);' +
+      'vec2 w=vec2(fb(q+t*.025),fb(q+vec2(5.2,1.3)-t*.02));' +
+      'float v=fb(q+2.4*w+g*.6);float ink=smoothstep(.42,.92,v);' +
+      'vec3 col=vec3(.043,.043,.039)+ink*vec3(.10,.095,.085)+g*a*(.07+.22*ink);' +
+      'col+=(h(gl_FragCoord.xy+fract(t)*91.)-.5)*.03;' +
+      'col*=1.-.6*length((uv-vec2(.5,.45))*vec2(1.1,1.));' +
+      'gl_FragColor=vec4(col,1.);}';
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; };
+    const pr = gl.createProgram();
+    gl.attachShader(pr, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs));
+    gl.linkProgram(pr); if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) return;
+    gl.useProgram(pr);
+    const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const uR = gl.getUniformLocation(pr, 'r'), uT = gl.getUniformLocation(pr, 't'), uM = gl.getUniformLocation(pr, 'm'), uA = gl.getUniformLocation(pr, 'a');
+    const size = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5) * 0.6;
+      c.width = Math.max(1, Math.round(c.clientWidth * dpr)); c.height = Math.max(1, Math.round(c.clientHeight * dpr));
+      gl.viewport(0, 0, c.width, c.height);
+    };
+    size();
+    if (window.ResizeObserver) { this.ro = new ResizeObserver(size); this.ro.observe(c); }
+    let on = true;
+    const t0 = performance.now();
+    const draw = () => {
+      this.mx += (this.tmx - this.mx) * 0.06; this.my += (this.tmy - this.my) * 0.06;
+      const col = this.hexToRgb(this.props.accent);
+      gl.uniform2f(uR, c.width, c.height); gl.uniform1f(uT, (performance.now() - t0) / 1000);
+      gl.uniform2f(uM, this.mx, this.my); gl.uniform3f(uA, col[0], col[1], col[2]);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    };
+    const loop = () => { this.raf = 0; if (!on) return; draw(); this.raf = requestAnimationFrame(loop); };
+    if (window.IntersectionObserver && !this.rm) { this.vis = new IntersectionObserver((es) => { on = es[0].isIntersecting; if (on && !this.raf) loop(); }); this.vis.observe(c); }
+    if (this.rm) draw(); else loop();
+  }
+  initBow() {
+    const root = this.root; const P = this.props;
+    if (!root || this.rm || P.bow === false) return;
+    const els = Array.prototype.slice.call(root.querySelectorAll('img.bw'));
+    if (!els.length) return;
+    const probe = document.createElement('canvas');
+    if (!(probe.getContext('webgl2') || probe.getContext('webgl'))) return;
+    let dead = false; const offs = [];
+    this.bowStop = () => { dead = true; offs.forEach((f) => f()); };
+    const num = (v, d) => (typeof v === 'number' && isFinite(v) ? v : d);
+    const tune = () => ({
+      k: num(this.props.curveK, 0.013), max: num(this.props.maxCurve, 0.06),
+      att: num(this.props.attack, 0.3), rel: num(this.props.release, 0.06), rad: num(this.props.radius, 4)
+    });
+    Promise.all([
+      import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js'),
+      import('https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.mjs').catch(() => null)
+    ]).then(([THREE, LenisMod]) => {
+      if (dead) return;
+      let renderer;
+      try { renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, premultipliedAlpha: true }); } catch (e) { return; }
+      const cv = renderer.domElement;
+      cv.setAttribute('aria-hidden', 'true');
+      cv.style.cssText = 'position:fixed;left:0;top:0;width:100vw;height:100vh;pointer-events:none;z-index:40;display:block';
+      renderer.setClearColor(0x000000, 0);
+      document.body.appendChild(cv);
+      offs.push(() => { cv.remove(); renderer.dispose(); });
+
+      const scene = new THREE.Scene();
+      const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, -10, 10);
+      const seg = Math.max(2, Math.min(96, Math.round(num(P.segments, 32))));
+      const geo = new THREE.PlaneGeometry(1, 1, seg, seg);
+      const vs = 'uniform float uVelocity;varying vec2 vUv;void main(){vUv=uv;vec3 p=position;' +
+        'float arch=cos((uv.x-0.5)*3.14159265);p.y+=arch*uVelocity;' +
+        'gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.0);}';
+      const fs = 'precision highp float;uniform sampler2D uTex;uniform vec2 uCover;uniform vec2 uSize;uniform float uRadius;' +
+        'uniform float uAlpha;uniform float uGray;uniform float uContrast;uniform float uBright;varying vec2 vUv;' +
+        'float sdRound(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}' +
+        'void main(){vec2 uv=(vUv-.5)*uCover+.5;vec4 c=texture2D(uTex,uv);' +
+        'float l=dot(c.rgb,vec3(.2126,.7152,.0722));c.rgb=mix(c.rgb,vec3(l),uGray);' +
+        'c.rgb=(c.rgb-.5)*uContrast+.5;c.rgb*=uBright;c.rgb=clamp(c.rgb,0.,1.);' +
+        'vec2 px=(vUv-.5)*uSize;float d=sdRound(px,uSize*.5,min(uRadius,min(uSize.x,uSize.y)*.5));' +
+        'float m=1.-smoothstep(-.75,.75,d);gl_FragColor=vec4(c.rgb,m*uAlpha);}';
+
+      const parseFilter = (img) => {
+        const f = img.style.filter || '';
+        const g = /grayscale\(([\d.]+)\)/.exec(f), k = /contrast\(([\d.]+)\)/.exec(f), b = /brightness\(([\d.]+)\)/.exec(f);
+        return { gray: g ? +g[1] : 0, con: k ? +k[1] : 1, bri: b ? +b[1] : 1, op: img.style.opacity !== '' ? +img.style.opacity : 1 };
+      };
+      const items = [];
+      const add = (img) => {
+        if (dead) return;
+        const tex = new THREE.Texture(img);
+        tex.colorSpace = THREE.NoColorSpace;
+        tex.minFilter = THREE.LinearMipmapLinearFilter; tex.magFilter = THREE.LinearFilter;
+        tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+        tex.needsUpdate = true;
+        const fl = parseFilter(img);
+        const mat = new THREE.ShaderMaterial({
+          vertexShader: vs, fragmentShader: fs, transparent: true, depthTest: false, depthWrite: false,
+          uniforms: {
+            uTex: { value: tex }, uVelocity: { value: 0 }, uCover: { value: new THREE.Vector2(1, 1) },
+            uSize: { value: new THREE.Vector2(1, 1) }, uRadius: { value: 4 }, uAlpha: { value: 1 },
+            uGray: { value: fl.gray }, uContrast: { value: fl.con }, uBright: { value: fl.bri }
+          }
+        });
+        const mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; mesh.visible = false;
+        scene.add(mesh);
+        img.classList.add('bw-tx');
+        items.push({ img, mesh, mat, op: fl.op, rv: img.closest('.rv'), aw: img.naturalWidth / img.naturalHeight });
+      };
+      els.forEach((img) => {
+        if (img.complete && img.naturalWidth) add(img);
+        else { const on = () => { img.removeEventListener('load', on); add(img); }; img.addEventListener('load', on); }
+      });
+      root.classList.add('bw-on');
+      offs.push(() => {
+        root.classList.remove('bw-on');
+        items.forEach((it) => { it.img.classList.remove('bw-tx'); it.mat.uniforms.uTex.value.dispose(); it.mat.dispose(); });
+        geo.dispose();
+      });
+
+      // Viewport. In a normal browser tab it is the window. When the page is shown in a frame taller
+      // than the screen (the design canvas preview), the window never scrolls, so follow the part of the
+      // page that is actually on screen instead.
+      const tall = () => window.innerHeight > Math.max(1600, (screen.height || 900) * 1.5);
+      let band = { top: 0, h: window.innerHeight };
+      if (window.IntersectionObserver) {
+        const th = []; for (let i = 0; i <= 1000; i++) th.push(i / 1000);
+        const io = new IntersectionObserver((es) => {
+          const r = es[es.length - 1].intersectionRect;
+          if (r.height > 0) band = { top: r.top, h: r.height };
+        }, { threshold: th });
+        io.observe(root); offs.push(() => io.disconnect());
+      }
+      let W = 0, H = 0, top = 0;
+      const sizeTo = (w, h, t) => {
+        h = Math.max(1, Math.min(h, 2400));
+        if (w === W && h === H && t === top) return;
+        W = w; H = h; top = t;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(W, H, false);
+        cam.left = -W / 2; cam.right = W / 2; cam.top = H / 2; cam.bottom = -H / 2; cam.updateProjectionMatrix();
+        if (tall()) { cv.style.position = 'absolute'; cv.style.top = (t + (window.scrollY || 0)) + 'px'; cv.style.height = H + 'px'; cv.style.width = W + 'px'; }
+        else { cv.style.position = 'fixed'; cv.style.top = '0px'; cv.style.height = '100vh'; cv.style.width = '100vw'; }
+      };
+
+      // Scroll velocity: Lenis when the window itself scrolls, wheel + position delta otherwise.
+      let lenis = null;
+      const Lenis = LenisMod && (LenisMod.default || LenisMod.Lenis);
+      if (Lenis && !tall() && document.documentElement.scrollHeight > window.innerHeight + 40) {
+        try { lenis = new Lenis({ anchors: true }); offs.push(() => lenis.destroy()); } catch (e) { lenis = null; }
+      }
+      let wheel = 0;
+      const onWheel = (e) => { wheel += e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? window.innerHeight : 1); };
+      window.addEventListener('wheel', onWheel, { passive: true });
+      offs.push(() => window.removeEventListener('wheel', onWheel));
+      let lastY = window.scrollY, lastBand = band.top, cur = 0, raf = 0;
+      const frame = (t) => {
+        raf = 0; if (dead) return;
+        if (lenis) lenis.raf(t);
+        const T = tune();
+        const isTall = tall();
+        const vw = document.documentElement.clientWidth || window.innerWidth;
+        if (isTall) sizeTo(vw, band.h, band.top); else sizeTo(vw, window.innerHeight, 0);
+        // px moved this frame
+        let v;
+        if (lenis) v = lenis.velocity || 0;
+        else if (isTall) { v = lastBand - band.top; lastBand = band.top; }
+        else { v = window.scrollY - lastY; lastY = window.scrollY; }
+        if (Math.abs(wheel) > Math.abs(v) && !lenis) v = wheel * 0.5;
+        wheel = 0;
+        const target = -Math.sign(v) * Math.min(Math.sqrt(Math.abs(v)) * T.k, T.max);
+        cur += (target - cur) * (Math.abs(target) > Math.abs(cur) ? T.att : T.rel);
+        if (Math.abs(cur) < 1e-4) cur = 0;
+        const margin = H * 0.15 + 40;
+        for (let i = 0; i < items.length; i++) {
+          const it = items[i]; const r = it.img.getBoundingClientRect();
+          const y0 = r.top - top;
+          const on = r.width > 0 && r.height > 0 && y0 + r.height > -margin && y0 < H + margin && r.right > 0 && r.left < W;
+          it.mesh.visible = on; if (!on) continue;
+          const w = r.width, h = r.height;
+          it.mesh.scale.set(w, h, 1);
+          it.mesh.position.x = r.left + w / 2 - W / 2;
+          it.mesh.position.y = -(y0 + h / 2) + H / 2;
+          const u = it.mat.uniforms;
+          const pa = w / h, ia = it.aw || pa;
+          if (pa > ia) u.uCover.value.set(1, ia / pa); else u.uCover.value.set(pa / ia, 1);
+          u.uSize.value.set(w, h);
+          u.uRadius.value = Math.max(T.rad, parseFloat(getComputedStyle(it.img).borderTopLeftRadius) || 0);
+          u.uVelocity.value = cur;
+          u.uAlpha.value = it.op * (it.rv ? +getComputedStyle(it.rv).opacity : 1);
+        }
+        renderer.render(scene, cam);
+        raf = requestAnimationFrame(frame);
+      };
+      raf = requestAnimationFrame(frame);
+      offs.push(() => { if (raf) cancelAnimationFrame(raf); });
+    }).catch(() => {});
+  }
+  initReveal() {
+    const root = this.root; if (!root || this.rm || !window.IntersectionObserver) return;
+    const els = root.querySelectorAll('.rv');
+    this.io = new IntersectionObserver((es) => {
+      es.forEach((e) => { if (e.isIntersecting) { e.target.setAttribute('data-in', ''); this.io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach((el) => this.io.observe(el));
+    root.classList.add('motion');
+  }
+}
+
+const c = new Component({"accent": "#E6D36A", "trail": true, "shader": true, "bow": true, "curveK": 0.013, "maxCurve": 0.06, "attack": 0.3, "release": 0.06, "radius": 4, "segments": 32});
+const q = (n) => document.querySelector('[data-ref="' + n + '"]');
+c.setRoot(q('pf-root')); c.setHero(q('home-hero')); c.setCanvas(q('hero-gl'));
+c.componentDidMount();
+</script>
+</body>
+</html>
